@@ -26,7 +26,7 @@
 
 ### 📊 GitHub Stats  
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SachinSharma3345&show_icons=true&theme=tokyonight" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Raj Aryan&show_icons=true&theme=tokyonight" height="180" />
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=SachinSharma3345&theme=tokyonight" height="180" />
 </p>  
 
@@ -34,7 +34,7 @@
 
 ### 🏆 GitHub Trophies  
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=SachinSharma3345&theme=onedark&no-frame=true&margin-w=15&margin-h=15" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Raj Aryan&theme=onedark&no-frame=true&margin-w=15&margin-h=15" />
 </p>  
 
 ---
@@ -48,7 +48,7 @@
   <a href="mailto:aryanraj9079@gmail.com" target="_blank">
     <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
-  <a href="https://github.com/SachinSharma3345" target="_blank">
+  <a href="https://github.com/Raj Aryan" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-black?style=for-the-badge&logo=github" />
   </a>
 </p>
